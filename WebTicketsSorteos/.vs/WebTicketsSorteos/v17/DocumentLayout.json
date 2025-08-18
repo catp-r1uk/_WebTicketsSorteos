@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9F332D6-A1B9-4451-A51C-47A2581AF0E9}|WebTicketsSorteos\\WebTicketsSorteos.csproj|d:\\trabajo\\1 personal\\webticketssorteos\\webticketssorteos\\webticketssorteos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9F332D6-A1B9-4451-A51C-47A2581AF0E9}|WebTicketsSorteos\\WebTicketsSorteos.csproj|solutionrelative:webticketssorteos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9F332D6-A1B9-4451-A51C-47A2581AF0E9}|WebTicketsSorteos\\WebTicketsSorteos.csproj|d:\\trabajo\\1 personal\\webticketssorteos\\webticketssorteos\\webticketssorteos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9F332D6-A1B9-4451-A51C-47A2581AF0E9}|WebTicketsSorteos\\WebTicketsSorteos.csproj|solutionrelative:webticketssorteos\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9F332D6-A1B9-4451-A51C-47A2581AF0E9}|WebTicketsSorteos\\WebTicketsSorteos.csproj|d:\\trabajo\\1 personal\\webticketssorteos\\webticketssorteos\\webticketssorteos\\models\\ticketmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9F332D6-A1B9-4451-A51C-47A2581AF0E9}|WebTicketsSorteos\\WebTicketsSorteos.csproj|solutionrelative:webticketssorteos\\models\\ticketmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:13:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:17:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketModel.cs",
+              "DocumentMoniker": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\WebTicketsSorteos\\Models\\TicketModel.cs",
+              "RelativeDocumentMoniker": "WebTicketsSorteos\\Models\\TicketModel.cs",
+              "ToolTip": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\WebTicketsSorteos\\Models\\TicketModel.cs",
+              "RelativeToolTip": "WebTicketsSorteos\\Models\\TicketModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:49:03.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\WebTicketsSorteos\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebTicketsSorteos\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\WebTicketsSorteos\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebTicketsSorteos\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:47:32.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\WebTicketsSorteos\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebTicketsSorteos\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Trabajo\\1 Personal\\WebTicketsSorteos\\WebTicketsSorteos\\WebTicketsSorteos\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebTicketsSorteos\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:44:12.784Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
